@@ -264,5 +264,11 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：抹茶粉和装饰草莓酱的用量或营养来源待补；现有配方为带装饰版本。",
+      "en": "Pending calculation: Matcha and decorative strawberry jam amounts/nutrition source need confirmation."
+    }
   }
 }

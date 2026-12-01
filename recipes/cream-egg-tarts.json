@@ -153,5 +153,40 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "totals": {
+      "calories": 1272.0,
+      "protein": 27.9,
+      "carbs": 71.2,
+      "fat": 99.1,
+      "saturatedFat": 57.5,
+      "fiber": 0.0,
+      "sugars": 69.6,
+      "sodium": 244.0,
+      "cholesterol": 1032.0
+    },
+    "note": {
+      "zh": "只计算蛋挞液，不含现成蛋挞皮；4个蛋黄按72g、1个蛋清按30g。挞皮大小和数量未记录，无法计算每只。 数值为近似估算，食材品牌可改变结果。",
+      "en": "Custard only, excluding purchased tart shells. Four yolks assumed 72 g and one white 30 g. Tart shell size and count were not recorded. Approximate estimate; brands may change values."
+    },
+    "sources": [
+      {
+        "label": "USDA FoodData Central SR Legacy (April 2018)",
+        "url": "https://fdc.nal.usda.gov/download-datasets/",
+        "fdcIds": [
+          "169655",
+          "170859",
+          "171265",
+          "171275",
+          "172183",
+          "172184"
+        ]
+      }
+    ],
+    "scope": {
+      "zh": "仅蛋挞液",
+      "en": "custard only"
+    }
   }
 }

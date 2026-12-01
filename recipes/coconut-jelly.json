@@ -214,5 +214,11 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：椰奶一罐的净重及脂肪含量未记录，普通版与MeloMelo版配料不同。",
+      "en": "Pending calculation: Coconut milk can size/fat content are unknown; ordinary and MeloMelo versions differ."
+    }
   }
 }

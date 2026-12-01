@@ -155,5 +155,37 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "totals": {
+      "calories": 1304.0,
+      "protein": 31.1,
+      "carbs": 195.7,
+      "fat": 43.1,
+      "saturatedFat": 24.8,
+      "fiber": 6.9,
+      "sugars": 12.8,
+      "cholesterol": 103.0,
+      "addedSugar": 12
+    },
+    "note": {
+      "zh": "8个面包；夹馅有盐黄油32–40g取中点36g，合计黄油48g。黄油按无盐黄油营养代入；表面海盐未计，钠不列入。 数值为近似估算，食材品牌可改变结果。",
+      "en": "Eight rolls. Salted filling butter is a 32–40 g range, calculated at 36 g (48 g total butter), represented by unsalted butter. Surface salt is omitted, so sodium is not shown. Approximate estimate; brands may change values."
+    },
+    "sources": [
+      {
+        "label": "USDA FoodData Central SR Legacy (April 2018)",
+        "url": "https://fdc.nal.usda.gov/download-datasets/",
+        "fdcIds": [
+          "168913",
+          "169655",
+          "169761",
+          "173430",
+          "173468",
+          "175043"
+        ]
+      }
+    ],
+    "servings": 8
   }
 }

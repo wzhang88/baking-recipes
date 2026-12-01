@@ -134,5 +134,37 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "totals": {
+      "calories": 381.0,
+      "protein": 13.7,
+      "carbs": 67.5,
+      "fat": 7.7,
+      "saturatedFat": 2.9,
+      "sodium": 106.0,
+      "cholesterol": 190.0
+    },
+    "note": {
+      "zh": "栗子泥按无糖熟栗子、南瓜泥按无盐罐装南瓜代入；Whole Foods现成派皮用量未记录，未计入。切块数未记录。 数值为近似估算，食材品牌可改变结果。",
+      "en": "Chestnut purée represented by unsweetened cooked chestnuts and pumpkin by unsalted canned pumpkin. Purchased Whole Foods crust excluded because its amount is unknown. Slice count unrecorded. Approximate estimate; brands may change values."
+    },
+    "sources": [
+      {
+        "label": "USDA FoodData Central SR Legacy (April 2018)",
+        "url": "https://fdc.nal.usda.gov/download-datasets/",
+        "fdcIds": [
+          "168450",
+          "169698",
+          "170166",
+          "171265",
+          "171287"
+        ]
+      }
+    ],
+    "scope": {
+      "zh": "仅派馅",
+      "en": "filling only"
+    }
   }
 }

@@ -286,13 +286,25 @@
   "photos": [
     {
       "src": "assets/black-sesame-toast-loaf.jpeg",
-      "alt": {"zh": "黑芝麻山形吐司的整条外观", "en": "Whole black sesame loaf with a marbled top"},
-      "caption": {"zh": "成品 · 整条", "en": "Finished loaf"}
+      "alt": {
+        "zh": "黑芝麻山形吐司的整条外观",
+        "en": "Whole black sesame loaf with a marbled top"
+      },
+      "caption": {
+        "zh": "成品 · 整条",
+        "en": "Finished loaf"
+      }
     },
     {
       "src": "assets/black-sesame-toast-slices.jpeg",
-      "alt": {"zh": "切开的黑芝麻吐司，展示芝麻旋纹与切面", "en": "Sliced black sesame toast showing the sesame swirl"},
-      "caption": {"zh": "切面 · 黑芝麻旋纹", "en": "Sliced crumb · sesame swirl"}
+      "alt": {
+        "zh": "切开的黑芝麻吐司，展示芝麻旋纹与切面",
+        "en": "Sliced black sesame toast showing the sesame swirl"
+      },
+      "caption": {
+        "zh": "切面 · 黑芝麻旋纹",
+        "en": "Sliced crumb · sesame swirl"
+      }
     }
   ],
   "trials": [],
@@ -315,5 +327,11 @@
   "displayStatus": {
     "zh": "已试做",
     "en": "Baked"
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：带糖黑芝麻酱、开心果酱用量与营养标签待确认。",
+      "en": "Pending calculation: Sweetened sesame paste and pistachio paste amounts/labels need confirmation."
+    }
   }
 }

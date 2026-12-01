@@ -152,5 +152,11 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：黑芝麻酱营养标签及40–45g糖的实际取值待确认。",
+      "en": "Pending calculation: Black sesame paste label and actual sugar amount (40–45 g) need confirmation."
+    }
   }
 }

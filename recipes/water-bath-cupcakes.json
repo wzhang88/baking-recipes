@@ -146,5 +146,38 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "totals": {
+      "calories": 272.0,
+      "protein": 8.2,
+      "carbs": 25.5,
+      "fat": 15.2,
+      "saturatedFat": 3.3,
+      "fiber": 0.2,
+      "sugars": 14.8,
+      "cholesterol": 188.0,
+      "addedSugar": 13
+    },
+    "note": {
+      "zh": "按6个纸杯和蛋液50g计算；奶粉按脱脂奶粉代入。盐约1g尚待确认，钠不列入。 数值为近似估算，食材品牌可改变结果。",
+      "en": "For six cupcakes; egg assumed 50 g and milk powder represented by nonfat dry milk. Salt (~1 g) is unconfirmed, so sodium is omitted. Approximate estimate; brands may change values."
+    },
+    "sources": [
+      {
+        "label": "USDA FoodData Central SR Legacy (April 2018)",
+        "url": "https://fdc.nal.usda.gov/download-datasets/",
+        "fdcIds": [
+          "169655",
+          "169698",
+          "169723",
+          "170877",
+          "171265",
+          "171287",
+          "172370"
+        ]
+      }
+    ],
+    "servings": 6
   }
 }

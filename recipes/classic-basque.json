@@ -23,14 +23,17 @@
             "en": "Cream cheese"
           },
           "amount": {
-            "zh": "1 盒",
-            "en": "1 package"
+            "zh": "1盒＝约226g（Philadelphia 原味砖装）",
+            "en": "1 package ≈ 226 g (Philadelphia Original brick)"
           },
           "detail": {
             "zh": "原方未注明净重",
             "en": "Net weight not specified in the original"
           },
-          "certainty": "unconfirmed"
+          "quantity": {
+            "value": 226,
+            "unit": "g"
+          }
         },
         {
           "name": {
@@ -123,6 +126,41 @@
       4,
       6,
       8
+    ]
+  },
+  "nutrition": {
+    "totals": {
+      "calories": 1823.0,
+      "protein": 34.7,
+      "carbs": 64.7,
+      "fat": 161.7,
+      "saturatedFat": 97.2,
+      "fiber": 0.1,
+      "sugars": 54.1,
+      "sodium": 1077.0,
+      "cholesterol": 838.0,
+      "addedSugar": 40
+    },
+    "note": {
+      "zh": "一盒按 Philadelphia 原味砖装 8 oz＝约226g；不计未定量的香草或柠檬。原记录未写切块数，故只列整只蛋糕。 数值为近似估算，食材品牌可改变结果。",
+      "en": "One package is Philadelphia Original brick, 8 oz ≈ 226 g. Unmeasured vanilla/lemon omitted. Slice count unrecorded, so only whole-cake totals are shown. Approximate estimate; brands may change values."
+    },
+    "sources": [
+      {
+        "label": "USDA FoodData Central SR Legacy (April 2018)",
+        "url": "https://fdc.nal.usda.gov/download-datasets/",
+        "fdcIds": [
+          "169655",
+          "169698",
+          "169723",
+          "170859",
+          "171287"
+        ]
+      },
+      {
+        "label": "Philadelphia Original Cream Cheese 8 oz label",
+        "url": "https://www.kraftheinz.com/philadelphia/products/00021000612239-original-cream-cheese"
+      }
     ]
   }
 }

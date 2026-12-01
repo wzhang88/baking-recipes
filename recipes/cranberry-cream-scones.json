@@ -200,5 +200,40 @@
       250,
       500
     ]
+  },
+  "nutrition": {
+    "totals": {
+      "calories": 741.0,
+      "protein": 11.0,
+      "carbs": 91.1,
+      "fat": 36.9,
+      "saturatedFat": 23.2,
+      "fiber": 1.7,
+      "sugars": 13.2,
+      "sodium": 501.0,
+      "cholesterol": 113.0,
+      "addedSugar": 10
+    },
+    "note": {
+      "zh": "按基础100g面粉和1:1淡奶油计算；不含适量蔓越莓或表面蛋液。成品个数未记录。 数值为近似估算，食材品牌可改变结果。",
+      "en": "Based on 100 g flour and cream at 1:1. Cranberries and egg wash are excluded because amounts vary. Piece count unrecorded. Approximate estimate; brands may change values."
+    },
+    "sources": [
+      {
+        "label": "USDA FoodData Central SR Legacy (April 2018)",
+        "url": "https://fdc.nal.usda.gov/download-datasets/",
+        "fdcIds": [
+          "169655",
+          "169723",
+          "170859",
+          "172803",
+          "173468"
+        ]
+      }
+    ],
+    "scope": {
+      "zh": "甜味基础面团",
+      "en": "sweet base dough"
+    }
   }
 }

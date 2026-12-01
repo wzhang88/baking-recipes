@@ -157,5 +157,11 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：加糖开心果酱与乳清蛋白粉标签、牛奶实际50–70g取值待确认。",
+      "en": "Pending calculation: Sweetened pistachio paste and whey labels plus actual milk amount (50–70 g) need confirmation."
+    }
   }
 }

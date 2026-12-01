@@ -192,5 +192,38 @@
       6,
       8
     ]
+  },
+  "nutrition": {
+    "totals": {
+      "calories": 1877.0,
+      "protein": 42.4,
+      "carbs": 160.6,
+      "fat": 119.2,
+      "saturatedFat": 43.7,
+      "fiber": 1.5,
+      "sugars": 92.1,
+      "cholesterol": 1069.0
+    },
+    "note": {
+      "zh": "包含100g淡奶油、30g草莓酱与20g奶油奶酪；草莓酱以USDA普通果酱代入。5个鸡蛋按250g估算；少许盐和柠檬汁未计，钠不列入。切块数未记录。 数值为近似估算，食材品牌可改变结果。",
+      "en": "Includes 100 g cream, 30 g strawberry jam and 20 g cream cheese. Generic USDA jam substitutes for the brand; five eggs assumed 250 g. Pinch of salt and lemon omitted, so sodium is not shown. Slice count unrecorded. Approximate estimate; brands may change values."
+    },
+    "sources": [
+      {
+        "label": "USDA FoodData Central SR Legacy (April 2018)",
+        "url": "https://fdc.nal.usda.gov/download-datasets/",
+        "fdcIds": [
+          "169641",
+          "169655",
+          "169698",
+          "169723",
+          "170859",
+          "171265",
+          "171287",
+          "172370",
+          "173418"
+        ]
+      }
+    ]
   }
 }

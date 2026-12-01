@@ -421,8 +421,8 @@
       "cholesterol": 304
     },
     "note": {
-      "zh": "沿用本次聊天的营养估算：假设馅料全部使用、馅料牛奶65g，不计少量装饰黑芝麻；单份为16个平均值，实际35–50g馅量各异。非实验室测定，食材标签可能不同。",
-      "en": "Prior recipe estimate: assumes all filling used, 65 g filling milk and no sesame garnish. Per serving averages 16 buns; actual 35–50 g fillings vary. Not lab-tested; ingredient labels may differ."
+      "zh": "沿用本次聊天的营养估算：假设馅料全部使用、馅料牛奶65g，不计少量装饰黑芝麻；原始估算以16个平均，Scale按比例换算，实际35–50g馅量各异。非实验室测定，食材标签可能不同。",
+      "en": "Prior recipe estimate: assumes all filling used, 65 g filling milk and no sesame garnish. Base estimate averages 16 buns; Scale adjusts proportionally; actual 35–50 g fillings vary. Not lab-tested; ingredient labels may differ."
     },
     "sources": [
       {

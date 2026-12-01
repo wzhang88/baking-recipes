@@ -180,5 +180,11 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：桃子味 whipped cream cheese 的产品营养及夹馅实际使用比例待核。",
+      "en": "Pending calculation: Peach whipped cream cheese label and actual filling used per macaron need confirmation."
+    }
   }
 }

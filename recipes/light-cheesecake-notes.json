@@ -169,5 +169,11 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：纸上奶油奶酪旁注250g，与标准一盒226g不一致；奶油与面粉种类也待核。",
+      "en": "Pending calculation: Handwritten 250 g cream cheese annotation conflicts with an 8 oz (226 g) brick; cream and flour types also need confirmation."
+    }
   }
 }

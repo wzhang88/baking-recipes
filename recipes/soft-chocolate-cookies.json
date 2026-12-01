@@ -197,5 +197,11 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：巧克力、坚果或葡萄干300g混合比例及实际白糖30–50g待定。",
+      "en": "Pending calculation: The 300 g chocolate/nut/raisin mix and actual 30–50 g white sugar amount vary."
+    }
   }
 }

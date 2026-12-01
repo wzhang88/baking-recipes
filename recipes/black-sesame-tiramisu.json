@@ -173,5 +173,11 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：手指饼干与浸液用量未记录，口味版本也不同。",
+      "en": "Pending calculation: Ladyfingers and dipping liquid amounts are missing; variants differ."
+    }
   }
 }
