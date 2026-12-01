@@ -131,6 +131,43 @@ function scaleControl(recipe, lang) {
   return control;
 }
 
+function renderNutrition(recipe, lang, factor) {
+  const en = lang === 'en';
+  const panel = node('section', null, 'nutrition-panel');
+  panel.append(node('h3', en ? 'Nutrition facts · estimate' : '营养价值 · 估算'));
+  const nutrition = recipe.data.nutrition;
+  if (!nutrition?.totals || !(nutrition.servings > 0)) {
+    panel.append(node('p', en ? 'Nutrition data not yet calculated.' : '营养数据尚未核算。', 'nutrition-note'));
+    return panel;
+  }
+  const { totals, servings } = nutrition;
+  const rows = [
+    ['calories', '热量', 'Energy', 'kcal'], ['protein', '蛋白质', 'Protein', 'g'],
+    ['carbs', '碳水化合物', 'Carbohydrates', 'g'], ['fat', '脂肪', 'Total fat', 'g'],
+    ['saturatedFat', '饱和脂肪', 'Saturated fat', 'g'], ['fiber', '膳食纤维', 'Dietary fiber', 'g'],
+    ['sugars', '总糖', 'Total sugars', 'g'], ['addedSugar', '添加糖', 'Added sugars', 'g'],
+    ['sodium', '钠', 'Sodium', 'mg'], ['cholesterol', '胆固醇', 'Cholesterol', 'mg']
+  ];
+  const fmt = (n, unit) => Number.isFinite(n) ? `${new Intl.NumberFormat(en ? 'en-US' : 'zh-CN', {maximumFractionDigits: unit === 'g' ? 1 : 0}).format(n)} ${unit}` : '—';
+  const yieldCount = new Intl.NumberFormat(en ? 'en-US' : 'zh-CN', {maximumFractionDigits: 1}).format(servings * factor);
+  const table = node('table', null, 'nutrition-table');
+  const head = node('thead'); const hr = node('tr');
+  for (const label of [en ? 'Nutrient' : '营养成分', en ? `Batch (${yieldCount} servings)` : `整批（${yieldCount}份）`, en ? 'Per serving' : '平均每份']) {
+    const th = node('th', label); th.scope = 'col'; hr.append(th);
+  }
+  head.append(hr); table.append(head);
+  const body = node('tbody');
+  for (const [key, zh, eng, unit] of rows) {
+    if (!Number.isFinite(totals[key])) continue;
+    const tr = node('tr'); const th = node('th', en ? eng : zh); th.scope = 'row';
+    tr.append(th, node('td', fmt(totals[key] * factor, unit)), node('td', fmt(totals[key] / servings, unit)));
+    body.append(tr);
+  }
+  table.append(body); panel.append(table);
+  panel.append(node('p', localized(nutrition.note, lang) || (en ? 'Values are estimates.' : '数值为估算。'), 'nutrition-note'));
+  return panel;
+}
+
 function renderStructured(recipe, lang) {
   const { element, summary, body, data } = recipe;
   const labels = node('div', null, 'labels');
@@ -190,11 +227,11 @@ function renderStructured(recipe, lang) {
   }
   columns.append(ingredients, method);
   const control = scaleControl(recipe, lang);
-  body.replaceChildren(...(photos.childElementCount ? [photos] : []), ...(control ? [control, columns] : [columns]));
+  body.replaceChildren(...(photos.childElementCount ? [photos] : []), ...(control ? [control, columns] : [columns]), renderNutrition(recipe, lang, factor));
 }
 
 async function loadRecipeData() {
-  const manifestResponse = await fetch('recipes/index.json?v=6');
+  const manifestResponse = await fetch('recipes/index.json?v=7');
   if (!manifestResponse.ok) throw new Error('Could not load recipe index');
   const manifest = await manifestResponse.json();
   if (manifest.version !== 1 || !Array.isArray(manifest.ids) || new Set(manifest.ids).size !== manifest.ids.length) {
@@ -202,7 +239,7 @@ async function loadRecipeData() {
   }
   const data = await Promise.all(manifest.ids.map(async id => {
     if (!/^[a-z0-9-]+$/.test(id)) throw new Error(`Invalid recipe ID: ${id}`);
-    const response = await fetch(`recipes/${id}.json?v=7`);
+    const response = await fetch(`recipes/${id}.json?v=8`);
     if (!response.ok) throw new Error(`Could not load ${id}`);
     const recipe = await response.json();
     if (recipe.id !== id || !recipe.displayStatus?.zh || !recipe.displayStatus?.en) {
