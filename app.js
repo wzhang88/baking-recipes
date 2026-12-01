@@ -7,6 +7,7 @@ const languageMessage = document.querySelector('#language-message');
 const heroDescription = document.querySelector('#hero-description');
 const recipeContainer = document.querySelector('#recipes');
 const loadMessage = document.querySelector('#load-message');
+const prefermentGuide = document.querySelector('#preferment-guide');
 
 const categoryNamesZh = { bread: '面包', cake: '蛋糕', snack: '点心' };
 const categoryNames = { bread: 'Bread', cake: 'Cakes', snack: 'Treats' };
@@ -35,6 +36,13 @@ function node(tag, text, className) {
 
 function localized(value, lang = language) {
   return typeof value === 'string' ? value : value?.[lang] ?? value?.zh ?? '';
+}
+
+function renderPrefermentGuide(lang) {
+  prefermentGuide.querySelector('.guide-title-zh').hidden = lang === 'en';
+  prefermentGuide.querySelector('.guide-title-en').hidden = lang !== 'en';
+  prefermentGuide.querySelector('.guide-zh').hidden = lang === 'en';
+  prefermentGuide.querySelector('.guide-en').hidden = lang !== 'en';
 }
 
 function scaleFactor(recipe) {
@@ -134,13 +142,31 @@ function scaleControl(recipe, lang) {
 function renderNutrition(recipe, lang, factor) {
   const en = lang === 'en';
   const panel = node('section', null, 'nutrition-panel');
-  panel.append(node('h3', en ? 'Nutrition facts · estimate' : '营养价值 · 估算'));
   const nutrition = recipe.data.nutrition;
-  if (!nutrition?.totals || !(nutrition.servings > 0)) {
-    panel.append(node('p', en ? 'Nutrition data not yet calculated.' : '营养数据尚未核算。', 'nutrition-note'));
+  const scope = localized(nutrition?.scope, lang);
+  panel.append(node('h3', (nutrition?.totals ? (en ? 'Nutrition facts · estimate' : '营养价值 · 估算') : (en ? 'Nutrition facts · pending' : '营养价值 · 待核算')) + (scope ? ` · ${scope}` : '')));
+  if (!nutrition?.totals) {
+    panel.append(node('p', localized(nutrition?.pending, lang) || (en ? 'Nutrition data not yet calculated.' : '营养数据尚未核算。'), 'nutrition-note'));
     return panel;
   }
   const { totals, servings } = nutrition;
+  const chosenServings = Number.isFinite(servings) && servings > 0 ? servings * factor : recipe.portionChoice;
+  const hasServings = Number.isFinite(chosenServings) && chosenServings > 0;
+  if (!Number.isFinite(servings) || servings <= 0) {
+    const choice = node('div', null, 'portion-control');
+    const label = node('label', en ? 'Divide the batch into' : '自行分成几份');
+    const select = node('select');
+    select.setAttribute('aria-label', label.textContent);
+    for (const count of [0, 2, 4, 6, 8, 10, 12, 16, 20, 24]) {
+      const option = node('option', count ? (en ? `${count} servings` : `${count} 份`) : (en ? 'Choose portions' : '选择份数'));
+      option.value = String(count);
+      select.append(option);
+    }
+    select.value = String(recipe.portionChoice || 0);
+    select.addEventListener('change', () => { recipe.portionChoice = Number(select.value) || null; renderStructured(recipe, language); });
+    choice.append(label, select);
+    panel.append(choice);
+  }
   const rows = [
     ['calories', '热量', 'Energy', 'kcal'], ['protein', '蛋白质', 'Protein', 'g'],
     ['carbs', '碳水化合物', 'Carbohydrates', 'g'], ['fat', '脂肪', 'Total fat', 'g'],
@@ -149,10 +175,10 @@ function renderNutrition(recipe, lang, factor) {
     ['sodium', '钠', 'Sodium', 'mg'], ['cholesterol', '胆固醇', 'Cholesterol', 'mg']
   ];
   const fmt = (n, unit) => Number.isFinite(n) ? `${new Intl.NumberFormat(en ? 'en-US' : 'zh-CN', {maximumFractionDigits: unit === 'g' ? 1 : 0}).format(n)} ${unit}` : '—';
-  const yieldCount = new Intl.NumberFormat(en ? 'en-US' : 'zh-CN', {maximumFractionDigits: 1}).format(servings * factor);
+  const yieldCount = hasServings ? new Intl.NumberFormat(en ? 'en-US' : 'zh-CN', {maximumFractionDigits: 1}).format(chosenServings) : null;
   const table = node('table', null, 'nutrition-table');
   const head = node('thead'); const hr = node('tr');
-  for (const label of [en ? 'Nutrient' : '营养成分', en ? `Batch (${yieldCount} servings)` : `整批（${yieldCount}份）`, en ? 'Per serving' : '平均每份']) {
+  for (const label of [en ? 'Nutrient' : '营养成分', yieldCount ? (en ? `Batch (${yieldCount} servings)` : `整批（${yieldCount}份）`) : (en ? 'Batch total' : '整批小计'), ...(hasServings ? [en ? 'Per serving' : '平均每份'] : [])]) {
     const th = node('th', label); th.scope = 'col'; hr.append(th);
   }
   head.append(hr); table.append(head);
@@ -160,7 +186,8 @@ function renderNutrition(recipe, lang, factor) {
   for (const [key, zh, eng, unit] of rows) {
     if (!Number.isFinite(totals[key])) continue;
     const tr = node('tr'); const th = node('th', en ? eng : zh); th.scope = 'row';
-    tr.append(th, node('td', fmt(totals[key] * factor, unit)), node('td', fmt(totals[key] / servings, unit)));
+    tr.append(th, node('td', fmt(totals[key] * factor, unit)));
+    if (hasServings) tr.append(node('td', fmt(totals[key] * factor / chosenServings, unit)));
     body.append(tr);
   }
   table.append(body); panel.append(table);
@@ -257,7 +284,7 @@ async function loadRecipeData() {
     const body = node('div', null, 'recipe-body');
     element.append(summary, body);
     recipeContainer.append(element);
-    const recipe = { element, summary, body, data: entry, scaleChoice: null,
+    const recipe = { element, summary, body, data: entry, scaleChoice: null, portionChoice: null,
       searchText: JSON.stringify(entry).toLocaleLowerCase().replace(/\s+/g, '') };
     recipes.push(recipe);
     renderStructured(recipe, language);
@@ -298,6 +325,7 @@ function setLanguage(next) {
     document.title = next === 'en' ? 'My Baking Recipes' : '我的烘焙配方';
     document.querySelector('h1').textContent = document.title;
     heroDescription.textContent = next === 'en' ? 'Breads, Basque cheesecakes & things to bake next' : '吐司、巴斯克和下次想烤的点心';
+    renderPrefermentGuide(next);
     document.querySelector('label[for="search"]').textContent = next === 'en' ? 'Find a recipe' : '找配方';
     search.placeholder = next === 'en' ? 'Try black sesame, yogurt, poolish' : '试试输入 黑芝麻、酸奶、波兰种';
     document.querySelector('.filters').setAttribute('aria-label', next === 'en' ? 'Filter recipes' : '筛选配方');
