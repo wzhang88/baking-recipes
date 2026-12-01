@@ -142,5 +142,11 @@
   "displayStatus": {
     "zh": "已试做",
     "en": "Baked"
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：低脂奶油奶酪、无花果酱的实际标签及草莓酱2小勺重量待确认。",
+      "en": "Pending calculation: Low-fat cream cheese and fig butter labels plus weight of two teaspoons of strawberry jam need confirmation."
+    }
   }
 }

@@ -208,5 +208,39 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "totals": {
+      "calories": 834.0,
+      "protein": 14.0,
+      "carbs": 149.0,
+      "fat": 18.7,
+      "saturatedFat": 11.1,
+      "fiber": 3.6,
+      "sodium": 90.0,
+      "cholesterol": 50.0,
+      "addedSugar": 15
+    },
+    "note": {
+      "zh": "只计算基础大福皮120g糯米粉版本；USDA生糯米代入糯米粉。不含奶油夹馅、试做增量或装饰。包数未记录。 数值为近似估算，食材品牌可改变结果。",
+      "en": "Base wrapper with 120 g glutinous rice flour, represented by USDA raw glutinous rice. Cream filling, trial adjustment and garnish are excluded. Piece count unrecorded. Approximate estimate; brands may change values."
+    },
+    "sources": [
+      {
+        "label": "USDA FoodData Central SR Legacy (April 2018)",
+        "url": "https://fdc.nal.usda.gov/download-datasets/",
+        "fdcIds": [
+          "168883",
+          "169655",
+          "169698",
+          "171265",
+          "173430"
+        ]
+      }
+    ],
+    "scope": {
+      "zh": "仅基础大福皮",
+      "en": "wrapper only"
+    }
   }
 }

@@ -294,5 +294,11 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：奶油奶酪与蛋黄用量带问号，且多层用途待核。",
+      "en": "Pending calculation: Cream cheese and yolk amounts are questioned, and component assembly is unclear."
+    }
   }
 }

@@ -103,5 +103,35 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "totals": {
+      "calories": 138.0,
+      "protein": 6.7,
+      "carbs": 12.3,
+      "fat": 6.9,
+      "saturatedFat": 4.2,
+      "fiber": 0.0,
+      "sugars": 12.5,
+      "sodium": 96.0,
+      "cholesterol": 21.0,
+      "addedSugar": 7
+    },
+    "note": {
+      "zh": "蛋清按30g计算；原记录未写分装数，故仅列整批。 数值为近似估算，食材品牌可改变结果。",
+      "en": "Egg white assumed 30 g. No number of bowls was recorded, so only batch totals are shown. Approximate estimate; brands may change values."
+    },
+    "sources": [
+      {
+        "label": "USDA FoodData Central SR Legacy (April 2018)",
+        "url": "https://fdc.nal.usda.gov/download-datasets/",
+        "fdcIds": [
+          "169655",
+          "170859",
+          "171265",
+          "172183"
+        ]
+      }
+    ]
   }
 }

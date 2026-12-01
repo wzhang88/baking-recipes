@@ -186,5 +186,36 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "totals": {
+      "calories": 3425.0,
+      "protein": 89.3,
+      "carbs": 455.1,
+      "fat": 146.2,
+      "fiber": 19.4,
+      "sodium": 1734.0,
+      "cholesterol": 1674.0,
+      "addedSugar": 70
+    },
+    "note": {
+      "zh": "红枣按干红枣、9个鸡蛋按去壳450g估算；少量朗姆酒和塔塔粉未计。未记录切块数。 数值为近似估算，食材品牌可改变结果。",
+      "en": "Jujubes represented by dried jujubes; nine eggs assumed 450 g edible weight. Unmeasured rum and cream of tartar excluded. Slice count unrecorded. Approximate estimate; brands may change values."
+    },
+    "sources": [
+      {
+        "label": "USDA FoodData Central SR Legacy (April 2018)",
+        "url": "https://fdc.nal.usda.gov/download-datasets/",
+        "fdcIds": [
+          "168152",
+          "168833",
+          "169655",
+          "169723",
+          "171287",
+          "172370",
+          "172803"
+        ]
+      }
+    ]
   }
 }

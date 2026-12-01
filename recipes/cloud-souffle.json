@@ -159,5 +159,36 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "totals": {
+      "calories": 233.0,
+      "protein": 12.7,
+      "carbs": 33.5,
+      "fat": 4.9,
+      "saturatedFat": 1.7,
+      "fiber": 0.1,
+      "sugars": 20.8,
+      "sodium": 159.0,
+      "cholesterol": 195.0,
+      "addedSugar": 20
+    },
+    "note": {
+      "zh": "3个蛋清按90g、1个蛋黄按18g估算；原记录未写分份数。 数值为近似估算，食材品牌可改变结果。",
+      "en": "Three whites assumed 90 g and one yolk 18 g; portion count was not recorded. Approximate estimate; brands may change values."
+    },
+    "sources": [
+      {
+        "label": "USDA FoodData Central SR Legacy (April 2018)",
+        "url": "https://fdc.nal.usda.gov/download-datasets/",
+        "fdcIds": [
+          "167747",
+          "169655",
+          "169698",
+          "172183",
+          "172184"
+        ]
+      }
+    ]
   }
 }

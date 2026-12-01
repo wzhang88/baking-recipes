@@ -187,5 +187,11 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：鸡蛋4个与旁注400g冲突，淀粉可选，香草及抹茶奶油用量未记。",
+      "en": "Pending calculation: Four eggs conflict with an annotated 400 g; starch varies and vanilla/matcha cream amounts are missing."
+    }
   }
 }

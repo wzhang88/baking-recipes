@@ -195,5 +195,11 @@
       250,
       500
     ]
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：肉馅肥瘦、调味料和面皮总粉量未确定。",
+      "en": "Pending calculation: Meat fat ratio, seasoning and total flour for the wrapper are not specified."
+    }
   }
 }

@@ -185,5 +185,38 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "totals": {
+      "calories": 515.0,
+      "protein": 7.9,
+      "carbs": 70.5,
+      "fat": 22.3,
+      "saturatedFat": 13.9,
+      "fiber": 1.3,
+      "sugars": 12.0,
+      "cholesterol": 68.0,
+      "addedSugar": 10
+    },
+    "note": {
+      "zh": "只计算甜味版基础面团；少许盐及巧克力、葡萄干未计。咸味版配料不同，未混入此表；成品个数未记录，钠不列入。 数值为近似估算，食材品牌可改变结果。",
+      "en": "Sweet base dough only. Pinch of salt, chocolate and raisins excluded. Savory version is not mixed into this table; piece count unrecorded. Sodium omitted. Approximate estimate; brands may change values."
+    },
+    "sources": [
+      {
+        "label": "USDA FoodData Central SR Legacy (April 2018)",
+        "url": "https://fdc.nal.usda.gov/download-datasets/",
+        "fdcIds": [
+          "169655",
+          "169723",
+          "170859",
+          "172803"
+        ]
+      }
+    ],
+    "scope": {
+      "zh": "仅甜味基础面团",
+      "en": "sweet base dough only"
+    }
   }
 }

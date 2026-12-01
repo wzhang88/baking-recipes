@@ -446,5 +446,11 @@
       6,
       8
     ]
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：第三层有马斯卡彭或草莓两个版本，另有可选淋面；所用奶酪与巧克力营养标签待核。",
+      "en": "Pending calculation: Third layer has mascarpone or strawberry alternatives and an optional glaze; cheese and chocolate labels need confirmation."
+    }
   }
 }

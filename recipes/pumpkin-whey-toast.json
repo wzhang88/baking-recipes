@@ -165,8 +165,14 @@
   "photos": [
     {
       "src": "assets/pumpkin-whey-toast-loaves.jpeg",
-      "alt": {"zh": "烤好的两条金黄色南瓜吐司，放在晾架上", "en": "Two golden pumpkin loaves cooling on a wire rack"},
-      "caption": {"zh": "成品 · 两条南瓜吐司", "en": "Finished bake · two pumpkin loaves"}
+      "alt": {
+        "zh": "烤好的两条金黄色南瓜吐司，放在晾架上",
+        "en": "Two golden pumpkin loaves cooling on a wire rack"
+      },
+      "caption": {
+        "zh": "成品 · 两条南瓜吐司",
+        "en": "Finished bake · two pumpkin loaves"
+      }
     }
   ],
   "trials": [],
@@ -189,5 +195,11 @@
       1,
       2
     ]
+  },
+  "nutrition": {
+    "pending": {
+      "zh": "待核算：乳清蛋白粉及 Protein Plus 牛奶的产品标签需要核对。",
+      "en": "Pending calculation: Whey isolate and Protein Plus milk product labels need confirmation."
+    }
   }
 }
