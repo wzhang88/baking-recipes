@@ -1,0 +1,434 @@
+{
+  "id": "purple-sweet-potato-ice-buns",
+  "category": "bread",
+  "status": "baked",
+  "displayStatus": {
+    "zh": "已试做 · 冷藏过夜仍柔软",
+    "en": "Baked · soft after overnight chilling"
+  },
+  "title": {
+    "zh": "紫薯芋泥冰面包",
+    "en": "Purple Sweet Potato & Taro Chilled Buns"
+  },
+  "summary": {
+    "zh": "V1 · 波兰种＋烫种 · 16个 · 320°F / 20分钟",
+    "en": "V1 · poolish + scald · 16 buns · 320°F / 20 min"
+  },
+  "sections": [
+    {
+      "title": {
+        "zh": "波兰种",
+        "en": "Poolish"
+      },
+      "ingredients": [
+        {
+          "name": {
+            "zh": "高筋粉",
+            "en": "Bread flour"
+          },
+          "amount": "100 g",
+          "quantity": {
+            "value": 100,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "水",
+            "en": "Water"
+          },
+          "amount": "100 g",
+          "quantity": {
+            "value": 100,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "干酵母",
+            "en": "Dry yeast"
+          },
+          "amount": "1 g",
+          "quantity": {
+            "value": 1,
+            "unit": "g"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "烫种",
+        "en": "Scald"
+      },
+      "ingredients": [
+        {
+          "name": {
+            "zh": "高筋粉",
+            "en": "Bread flour"
+          },
+          "amount": "40 g",
+          "quantity": {
+            "value": 40,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "沸水",
+            "en": "Boiling water"
+          },
+          "amount": "40 g",
+          "quantity": {
+            "value": 40,
+            "unit": "g"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "主面团",
+        "en": "Main dough"
+      },
+      "ingredients": [
+        {
+          "name": {
+            "zh": "高筋粉（含后补50g）",
+            "en": "Bread flour (includes 50 g added later)"
+          },
+          "amount": "270 g",
+          "quantity": {
+            "value": 270,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "低筋粉",
+            "en": "Cake flour"
+          },
+          "amount": "40 g",
+          "quantity": {
+            "value": 40,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "紫薯粉",
+            "en": "Purple sweet potato powder"
+          },
+          "amount": "15 g",
+          "quantity": {
+            "value": 15,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "乳清蛋白粉",
+            "en": "Whey isolate"
+          },
+          "amount": "15 g",
+          "quantity": {
+            "value": 15,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "牛奶",
+            "en": "Milk"
+          },
+          "amount": "150 g",
+          "quantity": {
+            "value": 150,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "全蛋液",
+            "en": "Beaten egg"
+          },
+          "amount": "50 g",
+          "quantity": {
+            "value": 50,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "脱脂奶粉",
+            "en": "Nonfat milk powder"
+          },
+          "amount": "16 g",
+          "quantity": {
+            "value": 16,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "细砂糖",
+            "en": "Sugar"
+          },
+          "amount": "45 g",
+          "quantity": {
+            "value": 45,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "盐",
+            "en": "Salt"
+          },
+          "amount": "5 g",
+          "quantity": {
+            "value": 5,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "干酵母",
+            "en": "Dry yeast"
+          },
+          "amount": "3 g",
+          "quantity": {
+            "value": 3,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "黄油",
+            "en": "Butter"
+          },
+          "amount": "25 g",
+          "quantity": {
+            "value": 25,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "牛油果油",
+            "en": "Avocado oil"
+          },
+          "amount": "15 g",
+          "quantity": {
+            "value": 15,
+            "unit": "g"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "紫薯芋泥馅",
+        "en": "Purple sweet potato and taro filling"
+      },
+      "ingredients": [
+        {
+          "name": {
+            "zh": "紫薯",
+            "en": "Purple sweet potato"
+          },
+          "amount": "300 g",
+          "quantity": {
+            "value": 300,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "芋头",
+            "en": "Taro"
+          },
+          "amount": "150 g",
+          "quantity": {
+            "value": 150,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "牛奶",
+            "en": "Milk"
+          },
+          "amount": "50–80 g",
+          "quantity": {
+            "min": 50,
+            "max": 80,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "炼乳",
+            "en": "Sweetened condensed milk"
+          },
+          "amount": "35 g",
+          "quantity": {
+            "value": 35,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "黄油",
+            "en": "Butter"
+          },
+          "amount": "10 g",
+          "quantity": {
+            "value": 10,
+            "unit": "g"
+          }
+        },
+        {
+          "name": {
+            "zh": "盐",
+            "en": "Salt"
+          },
+          "amount": "0.5 g",
+          "quantity": {
+            "value": 0.5,
+            "unit": "g"
+          }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "zh": "提前制作波兰种，冷藏发酵；高筋粉加沸水制成烫种，冷却备用。",
+      "en": "Prepare and refrigerate the poolish; mix boiling water with flour to make a scald and cool."
+    },
+    {
+      "zh": "紫薯、芋头蒸熟，加入牛奶、炼乳、黄油和盐，压成可包馅的泥，冷却。",
+      "en": "Steam sweet potato and taro until cooked; mash with milk, condensed milk, butter and salt; cool."
+    },
+    {
+      "zh": "混合主面团与双面种，揉面并加入黄油和牛油果油，进行一次发酵。",
+      "en": "Mix the main dough with both preferments, knead and incorporate butter and avocado oil; bulk ferment."
+    },
+    {
+      "zh": "分成16份，滚圆松弛，烤前包入35–50g熟馅，捏紧收口，独立摆放后二发，表面撒少量黑芝麻。",
+      "en": "Divide into 16, round and rest; enclose 35–50 g cooked filling each, seal and proof separately; garnish with black sesame."
+    },
+    {
+      "zh": "Gas Oven 预热至320°F（160°C），预热时下层盘有水，正式烘烤前去掉水，保留空烤盘挡底火。烤20分钟，全部熟透。",
+      "en": "Preheat gas oven to 320°F (160°C) with water in a lower tray; remove water before baking, retaining the empty tray as a heat shield. Bake 20 minutes; fully baked in this trial."
+    },
+    {
+      "zh": "晾架冷却后密封冷藏。",
+      "en": "Cool on a rack, wrap and refrigerate."
+    }
+  ],
+  "notes": [
+    {
+      "zh": "V1 馅料无额外糖、蜂蜜、淡奶油；35g炼乳甜度不足，V2拟加20g细砂糖，面团与烘烤参数不变，尚未实测。",
+      "en": "V1 filling contains no extra sugar, honey or cream; 35 g condensed milk was not sweet enough. V2 proposes 20 g extra sugar with unchanged dough and baking settings; not tested."
+    },
+    {
+      "zh": "底部上色略深，个别轻微爆馅；2026-11-30 冷藏过夜后实测依旧柔软。",
+      "en": "Bottoms browned somewhat deeply; minor filling leakage. On 2026-11-30, buns remained soft after overnight refrigeration."
+    },
+    {
+      "zh": "馅料牛奶为50–80g范围，具体单次重量未记录。",
+      "en": "Filling milk is a 50–80 g range; exact weight in this batch was not recorded."
+    }
+  ],
+  "photos": [
+    {
+      "src": "assets/purple-sweet-potato-ice-buns-finished.jpeg",
+      "alt": {
+        "zh": "成品：粉紫色面包",
+        "en": "Finished purple buns"
+      },
+      "caption": {
+        "zh": "成品：粉紫色面包",
+        "en": "Finished purple buns"
+      }
+    },
+    {
+      "src": "assets/purple-sweet-potato-ice-buns-crumb.jpeg",
+      "alt": {
+        "zh": "撕开后：紫薯芋泥夹馅与面包组织",
+        "en": "Torn bun showing taro filling and crumb"
+      },
+      "caption": {
+        "zh": "撕开后：紫薯芋泥夹馅与面包组织",
+        "en": "Torn bun showing taro filling and crumb"
+      }
+    },
+    {
+      "src": "assets/purple-sweet-potato-ice-buns-proofing.jpeg",
+      "alt": {
+        "zh": "烘烤前独立摆放",
+        "en": "Buns arranged separately before baking"
+      },
+      "caption": {
+        "zh": "烘烤前独立摆放",
+        "en": "Buns arranged separately before baking"
+      }
+    },
+    {
+      "src": "assets/purple-sweet-potato-ice-buns-bottom.jpeg",
+      "alt": {
+        "zh": "底部上色记录",
+        "en": "Bottom crust browning"
+      },
+      "caption": {
+        "zh": "底部上色记录",
+        "en": "Bottom crust browning"
+      }
+    }
+  ],
+  "trials": [],
+  "legacyAnchor": "purple-sweet-potato-ice-buns",
+  "scale": {
+    "type": "batch",
+    "baseYield": {
+      "count": 16,
+      "unit": {
+        "zh": "个",
+        "en": "buns"
+      }
+    },
+    "multipliers": [
+      0.5,
+      1,
+      1.5,
+      2
+    ]
+  },
+  "nutrition": {
+    "servings": 16,
+    "totals": {
+      "calories": 3115,
+      "protein": 105.6,
+      "carbs": 528,
+      "fat": 64,
+      "saturatedFat": 24,
+      "fiber": 28.8,
+      "sugars": 96,
+      "addedSugar": 60,
+      "sodium": 2400,
+      "cholesterol": 304
+    },
+    "note": {
+      "zh": "沿用本次聊天的营养估算：假设馅料全部使用、馅料牛奶65g，不计少量装饰黑芝麻；单份为16个平均值，实际35–50g馅量各异。非实验室测定，食材标签可能不同。",
+      "en": "Prior recipe estimate: assumes all filling used, 65 g filling milk and no sesame garnish. Per serving averages 16 buns; actual 35–50 g fillings vary. Not lab-tested; ingredient labels may differ."
+    },
+    "sources": [
+      {
+        "label": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/"
+      }
+    ]
+  }
+}

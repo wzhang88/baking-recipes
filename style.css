@@ -117,3 +117,13 @@ li + li { margin-top: .7rem; }
   .recipe { break-inside: avoid; box-shadow: none; margin-bottom: 1rem; }
   summary::after, summary::before { display: none; }
 }
+
+/* Nutrition table: reuse existing warm palette. */
+.nutrition-panel { margin-top: 1.75rem; padding: 1rem; border: 1px solid var(--line); border-radius: .85rem; background: #fbf4f1; }
+.nutrition-table { width: 100%; border-collapse: collapse; font-size: .92rem; font-variant-numeric: tabular-nums; }
+.nutrition-table th, .nutrition-table td { padding: .6rem .4rem; border-bottom: 1px solid var(--line); text-align: right; }
+.nutrition-table th:first-child { text-align: left; }
+.nutrition-table thead th { color: #7f4c59; }
+.nutrition-table tbody tr:first-child { font-weight: 750; }
+.nutrition-note { margin: .75rem 0 0; color: var(--muted); font-size: .85rem; overflow-wrap: anywhere; }
+@media (max-width: 42rem) { .nutrition-panel { padding: .7rem; } .nutrition-table { font-size: .82rem; } }
