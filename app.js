@@ -207,6 +207,7 @@ function renderStructured(recipe, lang) {
   icon.loading = 'lazy';
   labels.append(icon);
   labels.append(node('span', (lang === 'en' ? categoryNames : categoryNamesZh)[data.category] || data.category));
+  if (data.subcategory) labels.append(node('span', localized(data.subcategory, lang)));
   const status = node('span', localized(data.displayStatus, lang), 'status');
   if (data.status === 'planned') status.classList.add('planned');
   labels.append(status);
@@ -258,7 +259,7 @@ function renderStructured(recipe, lang) {
 }
 
 async function loadRecipeData() {
-  const manifestResponse = await fetch('recipes/index.json?v=7');
+  const manifestResponse = await fetch('recipes/index.json?v=8');
   if (!manifestResponse.ok) throw new Error('Could not load recipe index');
   const manifest = await manifestResponse.json();
   if (manifest.version !== 1 || !Array.isArray(manifest.ids) || new Set(manifest.ids).size !== manifest.ids.length) {
@@ -266,7 +267,7 @@ async function loadRecipeData() {
   }
   const data = await Promise.all(manifest.ids.map(async id => {
     if (!/^[a-z0-9-]+$/.test(id)) throw new Error(`Invalid recipe ID: ${id}`);
-    const response = await fetch(`recipes/${id}.json?v=10`);
+    const response = await fetch(`recipes/${id}.json?v=11`);
     if (!response.ok) throw new Error(`Could not load ${id}`);
     const recipe = await response.json();
     if (recipe.id !== id || !recipe.displayStatus?.zh || !recipe.displayStatus?.en) {
