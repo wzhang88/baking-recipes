@@ -1,0 +1,52 @@
+{
+  "id": "black-sesame-walnut-white-chocolate-cookies-v1",
+  "category": "snack",
+  "subcategory": {"zh": "曲奇", "en": "Cookies"},
+  "status": "saved",
+  "title": {"zh": "黑芝麻核桃白巧软曲奇 V1", "en": "Black Sesame, Walnut & White Chocolate Soft Cookies V1"},
+  "summary": {"zh": "约 15–16 个 · 每个约 40 g · 冷藏 30 分钟 · 355°F 烤 15 分钟", "en": "About 15–16 cookies · about 40 g each · chill 30 minutes · bake 15 minutes at 355°F"},
+  "sections": [
+    {
+      "title": {"zh": "材料", "en": "Ingredients"},
+      "ingredients": [
+        {"name": {"zh": "无盐黄油", "en": "Unsalted butter"}, "amount": "113 g", "quantity": {"value": 113, "unit": "g"}},
+        {"name": {"zh": "黄糖", "en": "Brown sugar"}, "amount": "100 g", "quantity": {"value": 100, "unit": "g"}},
+        {"name": {"zh": "白砂糖", "en": "Granulated sugar"}, "amount": "20 g", "quantity": {"value": 20, "unit": "g"}},
+        {"name": {"zh": "全蛋", "en": "Whole egg"}, "amount": {"zh": "1 个，约 50 g", "en": "1 egg, about 50 g"}, "quantity": {"value": 1, "unit": "egg", "kind": "whole", "approxGramPerEgg": 50}},
+        {"name": {"zh": "黑芝麻粉", "en": "Black sesame powder"}, "amount": "30 g", "quantity": {"value": 30, "unit": "g"}},
+        {"name": {"zh": "白芝麻酱", "en": "Tahini"}, "amount": "15 g", "quantity": {"value": 15, "unit": "g"}},
+        {"name": {"zh": "开心果酱", "en": "Pistachio spread"}, "amount": "15 g", "quantity": {"value": 15, "unit": "g"}},
+        {"name": {"zh": "中筋面粉", "en": "All-purpose flour"}, "amount": "125 g", "quantity": {"value": 125, "unit": "g"}},
+        {"name": {"zh": "低筋面粉", "en": "Cake flour"}, "amount": "40 g", "quantity": {"value": 40, "unit": "g"}},
+        {"name": {"zh": "玉米淀粉", "en": "Cornstarch"}, "amount": "5 g", "quantity": {"value": 5, "unit": "g"}},
+        {"name": {"zh": "小苏打", "en": "Baking soda"}, "amount": "2 g", "quantity": {"value": 2, "unit": "g"}},
+        {"name": {"zh": "泡打粉", "en": "Baking powder"}, "amount": "2 g", "quantity": {"value": 2, "unit": "g"}},
+        {"name": {"zh": "盐", "en": "Salt"}, "amount": "1 g", "quantity": {"value": 1, "unit": "g"}},
+        {"name": {"zh": "核桃碎", "en": "Chopped walnuts"}, "amount": "40 g", "quantity": {"value": 40, "unit": "g"}},
+        {"name": {"zh": "熟黑芝麻粒", "en": "Roasted black sesame seeds"}, "amount": "7.5 g", "quantity": {"value": 7.5, "unit": "g"}},
+        {"name": {"zh": "熟白芝麻粒", "en": "Roasted white sesame seeds"}, "amount": "7.5 g", "quantity": {"value": 7.5, "unit": "g"}},
+        {"name": {"zh": "白巧克力豆", "en": "White chocolate chips"}, "amount": "35 g", "quantity": {"value": 35, "unit": "g"}}
+      ]
+    }
+  ],
+  "steps": [
+    {"zh": "融化黄油，加入黑芝麻粉、白芝麻酱和开心果酱，搅拌均匀。黑芝麻粉不需要额外炒制。", "en": "Melt the butter. Stir in the black sesame powder, tahini, and pistachio spread until smooth. The black sesame powder does not need additional toasting."},
+    {"zh": "加入黄糖和白砂糖，搅拌均匀，无需打发。", "en": "Stir in the brown and granulated sugars; there is no need to cream or whip the mixture."},
+    {"zh": "待混合物降温后，加入一个全蛋和盐，充分搅拌乳化。", "en": "Let the mixture cool, then add the whole egg and salt. Mix thoroughly until emulsified."},
+    {"zh": "加入中筋面粉、低筋面粉、玉米淀粉、小苏打和泡打粉，翻拌至基本没有干粉。", "en": "Fold in the all-purpose flour, cake flour, cornstarch, baking soda, and baking powder until almost no dry flour remains."},
+    {"zh": "加入核桃碎、黑白芝麻粒及白巧克力豆，翻拌均匀。", "en": "Fold in the walnuts, black and white sesame seeds, and white chocolate chips."},
+    {"zh": "冷藏 30 分钟。", "en": "Chill the dough for 30 minutes."},
+    {"zh": "每份约 40 g，搓圆后稍微压扁，保持约 2–2.5 cm 厚度。", "en": "Portion about 40 g each, roll into balls, and flatten slightly to about 2–2.5 cm thick."},
+    {"zh": "Gas Oven 预热至 375°F（约 191°C），降至 355°F（约 179°C），在中上层烤 15 分钟。下层放空烤盘挡底火，无需加水。", "en": "Preheat the gas oven to 375°F (about 191°C), reduce to 355°F (about 179°C), and bake on an upper-middle rack for 15 minutes. Place an empty pan on a lower rack to shield the bottom heat; do not add water."},
+    {"zh": "出炉后移至晾网冷却。", "en": "Transfer to a wire rack to cool after baking."}
+  ],
+  "notes": [
+    {"zh": "实测成功：外缘微脆、内部柔软且有嚼劲。355°F 烤 15 分钟为本次 Gas Oven 的实测记录。", "en": "Tested successfully: lightly crisp edges with a soft, chewy center. The 355°F, 15-minute bake was tested in this gas oven."},
+    {"zh": "材料按 1 个全蛋约 50 g 计算，理论面团总重 608 g；按每个约 40 g，约做 15–16 个。换算仅改变材料用量，冷藏与烘烤时间按原次实测保留。", "en": "With one egg estimated at 50 g, the theoretical dough weight is 608 g. At about 40 g each, expect roughly 15–16 cookies. Scaling changes ingredient amounts only; chilling and baking times remain the original tested record."}
+  ],
+  "photos": [],
+  "trials": [],
+  "displayStatus": {"zh": "实测成功", "en": "Tested"},
+  "scale": {"type": "batch", "baseYield": {"count": 1, "unit": {"zh": "份原方", "en": "original batch"}}, "multipliers": [0.5, 1, 2]},
+  "nutrition": {"pending": {"zh": "待核算：白芝麻酱、开心果酱及白巧克力豆的具体品牌与营养标签未记录。", "en": "Pending calculation: brand and nutrition labels for the tahini, pistachio spread, and white chocolate chips were not recorded."}}
+}
